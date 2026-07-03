@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delareti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--  DESCRIÇÃO EM CIMA-->
+<div id="announcement-bar">10% off. Collection summer 2026</div>
+
+<!-- NAV -->
+<div id="nav-wrapper">
+  <nav class="nav">
+    <div class="nav-left">
+      <a onclick="go('collection')">News</a>
+      
+      <a onclick="go('contact')">contact</a>
+      <a onclick="go('news')">register</a>
+      <a onclick="go('cart')">cart</a>
+    </div>
+
+    <div class="nav-logo" onclick="go('home')">Delareti</div>
+    
+
+    <div class="nav-right">
+      <div class="nav-icon" id="search-btn" onclick="toggleSearch()" title="Pesquisar">
+        <img src="search.png" alt="">
+      </div>
+      <div class="nav-icon" onclick="go('news')" title="Menu">
+       <img src="menu.png" alt="">
+      </div>
+      <span class="nav-label"><a href="index.html">menu</a></span>
+
+      
+      <div class="search-drop" id="sdrop">
+        <div class="search-input-row">
+          <input type="text" id="sinput" placeholder="" oninput="filterSearch(this.value)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L22 22"/></svg>
+        </div>
+        <div id="sresults">
+          <div class="sres" onclick="go('product')">
+            <div class="sthumb" > <img src="shopping_img1.webp" ></div>
+            <span class="sname">DELARETI Jazebel accesories</span>
+          </div>
+          <div class="sres" onclick="go('product')">
+            <div class="sthumb" > <img src="shopping_img7.webp"></div>
+            <span class="sname">midnight sun dress</span>
+          </div>
+          <div class="sres" onclick="go('product')">
+            <div class="sthumb" > <img src="shopping_img3.webp"></div>
+            <span class="sname">shine bluemarine dress</span>
+          </div>
+          <div class="sres" onclick="go('product')">
+            <div class="sthumb" > <img src="shopping_img2.webp"></div>
+            <span class="sname">blueprint</span>
+          </div>
+          <div class="sres" onclick="go('product')">
+            <div class="sthumb" > <img src="shopping_img4.webp"></div>
+            <span class="sname">Jacobe bag</span>
+          </div>
+          <div class="sres" onclick="go('product')">
+            <div class="sthumb"> <img src="shopping_img6.webp"></div>
+            <span class="sname">DELARETI Jaguar accesories</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+
+<!-- 
+     HOME
+-->
+<div class="page active" id="page-home">
+  <div class="home-hero"></div>
+
+  <div class="home-coll">
+    <div class="home-coll-head">
+      <span class="brand">Delareti</span>
+      <span class="label">collection summer</span>
+    </div>
+
+    <div class="home-grid">
+      <div class="home-img home-img-1"></div>
+      <div class="home-img home-img-2"></div>
+      <div class="home-img home-img-3"></div>
+    </div>
+
+    <p class="home-join">Join in the club</p>
+  </div>
+  <div class="home-strip"></div>
+</div>
+
+<!-- 
+     COLLECTION
+-->
+<div class="page" id="page-collection">
+  <div class="coll-hero">
+    <div class="coll-hero-txt">
+      <div class="coll-label">Collection</div>
+      <div class="coll-title">spring</div>
+      <div class="coll-sub">show in venice</div>
+    </div>
+  </div>
+
+  <div class="coll-info">
+    <p class="coll-info-t">The collection was launched <strong>Venice, Italy.</strong></p>
+    <p class="coll-info-d">The long-awaited spring collection has arrived at official Delareti stores.<br>Clothing for maximum comfort for all types of people.</p>
+  </div>
+
+  <div class="coll-editorial">
+    <div class="ed-img ed-img-1"><span class="ed-caption">Photographer: Carlos Renaud</span></div>
+    <div class="ed-img ed-img-2"><span class="ed-caption">Photographer: Carlos Renaud</span></div>
+    <div class="ed-img ed-img-3"><span class="ed-caption">Photographer: Carlos Renaud</span></div>
+  </div>
+
+  <div class="coll-divider"></div>
+
+  <div class="prod-grid">
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-1">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">jaqueta anulada de lã e retoques jeans</p><p class="pc-price">USD 1.098,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-2">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">bluemarine com pérolas de marettimo</p><p class="pc-price">USD 304,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-3">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">jaqueta azulada de lã e retoques jeans</p><p class="pc-price">USD 3.090,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-4">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">jaqueta anulada de lã e retoques jeans</p><p class="pc-price">USD 1.788,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-5">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">botina azul marinho</p><p class="pc-price">USD 2.145,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-6">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">shell of sea ibiza</p><p class="pc-price">USD 4.781,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-7">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">shine bluemarine</p><p class="pc-price">USD 2.578,00</p></div>
+    </div>
+
+    <div class="pc" onclick="go('product')">
+      <div class="pc-img pc-img-8">
+        <div class="pc-actions"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div></div>
+        <div class="pc-bag"><div class="ci ci2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div></div>
+      </div>
+      <div class="pc-info"><p class="pc-name">accesories by delareti</p><p class="pc-price">USD 698,00</p></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 
+   PRODUCT
+-->
+<div class="page" id="page-product">
+  <div class="prod-page">
+    
+    <div class="prod-l">
+      <h1 class="prod-name">Small nappa leather shopper</h1>
+      <p class="prod-color">Color:<span>blue</span><span class="prod-pill">unique</span></p>
+      <p class="prod-price">USD 378,00</p>
+      <button class="prod-buy" onclick="go('cart')">buy</button>
+    </div>
+
+    
+    <div class="prod-c">
+      <div class="prod-img-wrap">
+
+      </div>
+    </div>
+
+    <div class="prod-r">
+      <div class="swatches">
+        <div class="sw sw-1"></div>
+        <div class="sw sw-2"></div>
+        <div class="sw sw-3"></div>
+        <div class="sw sw-4"></div>
+      </div>
+      <div class="acc-wrap">
+        <div class="acc-row">
+          <span>Info  Details</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="acc-row">
+          <span>Product care</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="prod-icons">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--
+  CART
+-->
+<div class="page" id="page-cart">
+  <div class="cart-hero">
+    <h1 class="cart-hero-t">Your shopping cart</h1>
+  </div>
+
+  <div class="cart-list">
+    <div class="cart-row">
+      <div class="cart-cb chk"></div>
+      <div class="cart-thumb ct1"></div>
+      <div class="cart-info">
+        <p class="cart-name">DELARETI Jazebel accesories</p>
+        <span class="tag">unique</span>
+        <p class="cart-price">USD 35,00</p>
+      </div>
+      <div class="cart-acts">
+        <select class="cart-qty"><option>Qty: 1</option><option>Qty: 2</option><option>Qty: 3</option></select>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></div>
+      </div>
+    </div>
+
+    <div class="cart-row">
+      <div class="cart-cb chk"></div>
+      <div class="cart-thumb ct2"></div>
+      <div class="cart-info">
+        <p class="cart-name">DELARETI vogel im kafig</p>
+        <span class="tag">BLUE/PP</span>
+        <p class="cart-price">USD 123,00</p>
+      </div>
+      <div class="cart-acts">
+        <select class="cart-qty"><option>Qty: 1</option><option>Qty: 2</option></select>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></div>
+      </div>
+    </div>
+
+    <div class="cart-row">
+      <div class="cart-cb chk"></div>
+      <div class="cart-thumb ct3"></div>
+      <div class="cart-info">
+        <p class="cart-name">DELARETI une barque sur l'ocean</p>
+        <span class="tag">BLUE/PP</span>
+        <p class="cart-price">USD 432,00</p>
+      </div>
+      <div class="cart-acts">
+        <select class="cart-qty"><option>Qty: 1</option><option>Qty: 2</option></select>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></div>
+      </div>
+    </div>
+
+    <div class="cart-row">
+      <div class="cart-cb chk"></div>
+      <div class="cart-thumb ct4"></div>
+      <div class="cart-info">
+        <p class="cart-name">DELARETI ginseng strip</p>
+        <span class="tag">BLUE/PP</span>
+        <p class="cart-price">USD 113,00</p>
+      </div>
+      <div class="cart-acts">
+        <select class="cart-qty"><option>Qty: 1</option><option>Qty: 2</option></select>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></div>
+      </div>
+    </div>
+
+    <div class="cart-row">
+      <div class="cart-cb chk"></div>
+      <div class="cart-thumb ct5"></div>
+      <div class="cart-info">
+        <p class="cart-name">DELARETI i took a pill in ibiza</p>
+        <span class="tag">BLUE/PP</span>
+        <p class="cart-price">USD 113,00</p>
+      </div>
+      <div class="cart-acts">
+        <select class="cart-qty"><option>Qty: 1</option><option>Qty: 2</option></select>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></div>
+      </div>
+    </div>
+
+    <div class="cart-row">
+      <div class="cart-cb chk"></div>
+      <div class="cart-thumb ct6"></div>
+      <div class="cart-info">
+        <p class="cart-name">DELARETI lush life</p>
+        <span class="tag">BLUE/PP</span>
+        <p class="cart-price">USD 378,00</p>
+      </div>
+      <div class="cart-acts">
+        <select class="cart-qty"><option>Qty: 1</option><option>Qty: 2</option></select>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l8.84 8.85 8.84-8.85a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div class="cai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--
+    REGISTER
+ -->
+<div class="page" id="page-news">
+  <div class="news-tabs">
+    <span class="ntab active" onclick="setNTab(this)">Fashion</span>
+    <span class="ntab" onclick="setNTab(this)">lifestyles</span>
+  </div>
+
+  <div class="news-wrap">
+    <div class="news-collage">
+      <div class="nc nb1"></div>
+      <div class="nc nc-span nb2"></div>
+      <div class="nc nb3"></div>
+      <div class="nc nb4"></div>
+      <div class="nc nb5"></div>
+      <div class="nc nb6"></div>
+      <div class="nc nb7"></div>
+    </div>
+
+    <div class="news-form">
+      <h2 class="nf-title">Register on our website</h2>
+      <p class="nf-label">Email</p>
+      <input type="email" class="nf-input" placeholder="">
+      <p class="nf-privacy">
+        By clicking "Register" you declare that you agree to your personal data being processed for the purpose of subscribing you to Delareti's personalized newsletter, as indicated in the Policy.
+      </p>
+      <button class="nf-btn">register</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- 
+    CONTACT
+-->
+<div class="page" id="page-contact">
+  <div class="contact-hero">
+    <h1 class="contact-h1">Contact us</h1>
+  </div>
+
+  <div class="contact-bar">
+    <div class="social-row">
+      <!-- Instagram -->
+      <div class="si">
+        <a href="https://www.instagram.com/bydelareti/">
+       <img src="instagram.png" alt="">
+       </a>
+       
+      </div>
+      <!-- TikTok -->
+      <div class="si">
+         <a href="https://www.tiktok.com/@sopafelizz">
+        <img src="video.png" alt="">
+        </a>
+      </div>
+      <!-- Celular -->
+      <div class="si">
+
+       <img src="telephone.png" alt="">
+      </div>
+      <!-- X -->
+      <div class="si">
+        <a href="https://x.com/?lang=pt">
+       <img src="twitter.png" alt="">
+      </div>
+    </div>
+
+    <div class="ctabs">
+      <span class="ctab active" onclick="setCTab(this)">Delareti</span>
+      <span class="ctab" onclick="setCTab(this)">lifestyles</span>
+    </div>
+  </div>
+
+  <div class="contact-accs">
+    <div class="cacc">
+      <div class="cacc-icon">
+        <img src="home.png" alt="">
+      </div>
+      <span class="cacc-label">service in our boutique</span>
+      <span class="cacc-plus">+</span>
+    </div>
+
+    <div class="cacc">
+      <div class="cacc-icon">
+        <img src="user.png" alt="">
+      </div>
+      <span class="cacc-label">Client services</span>
+      <span class="cacc-plus">+</span>
+    </div>
+  </div>
+
+  <div class="contact-lower">
+    <div class="contact-photo"><div class="ph" style="color:rgba(255,255,255,.15)"></div></div>
+    <div class="contact-form">
+      <div class="cf-grid">
+        <div>
+          <p class="cf-label">Phone number</p>
+          <input type="tel" class="cf-input">
+        </div>
+        <div>
+          <p class="cf-label">Complete name</p>
+          <input type="text" class="cf-input">
+        </div>
+        <div>
+          <p class="cf-label">Adress</p>
+          <input type="text" class="cf-input">
+        </div>
+        <div>
+          <p class="cf-label">Email</p>
+          <input type="email" class="cf-input">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- SCRIPT IA -->
+<script>
+/* ─── navigation ────────────────────────────────────────── */
+function go(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const t=document.getElementById('page-'+page);
+  if(t) t.classList.add('active');
+  const bar=document.getElementById('announcement-bar');
+  if(bar) bar.style.display=(page==='home')?'block':'none';
+  closeSearch();
+  window.scrollTo({top:0,behavior:'instant'});
+}
+
+/* ─── search ─────────────────────────────────────────────── */
+function toggleSearch(){
+  const d=document.getElementById('sdrop');
+  const b=document.getElementById('search-btn');
+  const open=d.classList.contains('open');
+  if(open){
+    d.classList.remove('open');
+    b.classList.remove('on');
+  } else {
+    d.classList.add('open');
+    b.classList.add('on');
+    document.getElementById('sinput').focus();
+  }
+}
+function closeSearch(){
+  document.getElementById('sdrop').classList.remove('open');
+  document.getElementById('search-btn').classList.remove('on');
+}
+function filterSearch(v){
+  document.querySelectorAll('.sres').forEach(r=>{
+    const n=r.querySelector('.sname').textContent.toLowerCase();
+    r.style.display=n.includes(v.toLowerCase())?'':'none';
+  });
+}
+document.addEventListener('click',function(e){
+  if(!document.getElementById('nav-wrapper').contains(e.target)) closeSearch();
+});
+
+/* ─── news tabs ──────────────────────────────────────────── */
+function setNTab(el){
+  document.querySelectorAll('.ntab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+}
+
+/* ─── contact tabs ───────────────────────────────────────── */
+function setCTab(el){
+  document.querySelectorAll('.ctab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+}
+</script>
+</body>
+</html>
